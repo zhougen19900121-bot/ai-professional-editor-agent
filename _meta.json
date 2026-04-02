@@ -1,0 +1,18 @@
+{
+  "ownerId": "zhiyu-tech",
+  "slug": "ai-professional-editor",
+  "name": "AI-Pro-Editor专业影视智能剪辑系统",
+  "version": "1.0.0",
+  "tagline": "专业级AI辅助影视剪辑，超越火宝短剧的智能剪辑决策引擎",
+  "description": "AI-Pro-Editor专业影视智能剪辑系统，支持素材管理/智能剪辑/专业调色/字幕特效/多版本输出，超越FFmpeg拼接的专业剪辑方案。",
+  "author": "智与科技 ZG影视工作室",
+  "tags": ["AI剪辑", "视频后期", "DaVinci", "调色", "字幕制作"],
+  "features": [
+    "七步专业剪辑流程",
+    "专业调色（LUT/一级/二级）",
+    "动态字幕与特效字幕",
+    "多轨混音合成",
+    "多版本输出（横版/竖版/精华/预告）"
+  ],
+  "publishedAt": 1743600000000
+}
